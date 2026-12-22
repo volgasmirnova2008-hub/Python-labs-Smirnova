@@ -1,0 +1,1 @@
+((((((aa,aa),(aa,aa)),((AA,aa),(Aa,AA))),(((AA,aa),(aa,AA)),((aa,Aa),(aa,AA)))),((((AA,AA),(Aa,AA)),((Aa,aa),(AA,Aa))),(((Aa,aa),(aa,AA)),((aa,Aa),(Aa,Aa))))),(((((Aa,aa),(aa,Aa)),((AA,Aa),(AA,Aa))),(((Aa,aa),(aa,AA)),((Aa,Aa),(Aa,AA)))),((((AA,aa),(aa,Aa)),((aa,aa),(AA,Aa))),(((aa,aa),(aa,Aa)),((AA,AA),(aa,aa))))));
